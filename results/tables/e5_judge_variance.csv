@@ -1,0 +1,3 @@
+judge,records,verdict_flips,flip_rate,ci_low,ci_high,mean_score_range,share_score_varies
+openai/gpt-oss-20b,100,1,0.01,0.0017673865655472645,0.0544875247609346,0.015,0.04
+qwen/qwen3.8-27b,100,0,0.0,0.0,0.03699480747600191,0.0,0.0

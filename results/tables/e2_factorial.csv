@@ -1,0 +1,4 @@
+factor,mismatch_rate,ci,runs
+prompt only (model fixed),0.1814814814814815,"(0.1635, 0.201)",1620
+model only (prompt fixed),0.2111111111111111,"(0.1788, 0.2475)",540
+prompt and model,0.24814814814814815,"(0.2336, 0.2633)",3240

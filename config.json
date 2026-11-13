@@ -1,0 +1,21 @@
+{
+  "models": {
+    "A1": "openai/gpt-oss-120b",
+    "A2": "qwen/qwen3.8-27b",
+    "B": "openai/gpt-oss-20b"
+  },
+  "e4_model": "A1",
+  "reps": 3,
+  "e4_reps": 3,
+  "min_interval": 2.5,
+  "mock": {
+    "models": {
+      "A1": "mock-a1",
+      "A2": "mock-a2",
+      "B": "mock-b"
+    },
+    "e4_model": "A1",
+    "reps": 3,
+    "e4_reps": 3
+  }
+}

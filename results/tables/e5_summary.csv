@@ -1,0 +1,4 @@
+method,detected,faults,detection,det_ci_low,det_ci_high,false_alarms,controls,fp,fp_ci_low,fp_ci_high
+TriggerCheck (same 20-prompt sample),8,18,0.4444444444444444,0.2456,0.6628,3,9,0.3333333333333333,0.1206,0.6458
+DeepEval Tool Use (openai/gpt-oss-20b),6,18,0.3333333333333333,0.1628,0.5625,0,9,0.0,0.0,0.2992
+"DeepEval, fixed rule: pass rate down > 10%",4,18,0.2222222222222222,0.09,0.4522,0,9,0.0,0.0,0.2992

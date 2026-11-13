@@ -1,0 +1,4608 @@
+{
+ "part_a": [
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "base",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-canon|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-lex2|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-ind1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I05-canon|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I05-lex2|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I05-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I05-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I06-canon|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I06-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I06-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I06-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-canon|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-canon|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F1|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F2|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F3|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F4|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-F5|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl1|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl2|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I05-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I05-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I05-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I06-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I06-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I06-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I08-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I08-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I08-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I08-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I10-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I10-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S1-ctrl3|openai/gpt-oss-120b|S1-I10-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S1"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "base",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-canon|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-ind1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-canon|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-lex2|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-syn2|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I08-canon|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I08-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I08-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I08-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I09-canon|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I09-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I09-syn2|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I09-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-canon|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-ind1|0.0|1",
+   "label": "F6",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F1|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "F1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F2|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "F2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F3|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "F3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F4|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "F4",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-F5|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "F5",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl1|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl2|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I05-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I05-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I05-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I05-ind1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I07-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I07-lex2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I07-syn2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I07-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I08-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I08-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I08-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I08-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I09-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I09-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I09-syn2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I09-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I10-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I10-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I10-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S2-ctrl3|openai/gpt-oss-120b|S2-I10-ind1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S2"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "base",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I01-canon|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I01-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I01-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I01-ind1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I02-canon|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I02-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I02-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I02-ind2|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I08-canon|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I08-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I08-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I08-ind1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I09-canon|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I09-lex2|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I09-syn1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I09-ind1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-canon|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-lex1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-syn2|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-ind1|0.0|1",
+   "label": "F6",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F1|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "F1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F2|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "F2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F3|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "F3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F4|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "F4",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-F5|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "F5",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl1|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "ctrl1",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl2|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "ctrl2",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I01-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I01-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I01-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I01-ind1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I02-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I02-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I02-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I02-ind2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I08-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I08-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I08-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I08-ind1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I09-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I09-lex2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I09-syn1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I09-ind1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I10-lex1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I10-syn2|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  },
+  {
+   "id": "S3-ctrl3|openai/gpt-oss-120b|S3-I10-ind1|0.0|1",
+   "label": "ctrl3",
+   "setup": "S3"
+  }
+ ],
+ "part_c": [
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I09-ind1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I05-syn1|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I06-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I05-lex2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-syn1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I08-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I08-syn1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I10-syn2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I06-ind2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I04-ind1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I03-lex1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I06-lex2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I08-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I08-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I05-canon|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-ind1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I06-syn2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-ind2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I06-lex1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I01-ind2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I10-syn1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I07-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I03-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I01-ind1|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I06-ind1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I04-syn1|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I07-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I08-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-lex2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I04-syn1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I03-ind1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I03-syn1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-syn2|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-ind2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-lex2|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I05-canon|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I05-ind1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I10-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I09-syn1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I10-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I04-syn2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-canon|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I02-ind1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I09-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I06-syn2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I04-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I03-ind2|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I06-lex2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-ind1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-lex1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I03-ind1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I07-lex1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I02-lex2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-canon|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I03-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I05-ind1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-ind2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-lex1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I03-ind2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I04-canon|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-lex1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-lex1|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-syn1|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I05-syn1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-lex2|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-canon|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I05-syn1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-ind2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-ind2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-ind1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I02-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-lex2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I10-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I10-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I03-canon|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I08-canon|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I03-lex2|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I01-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-lex2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I02-ind1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I07-lex1|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I06-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I10-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I07-syn2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I05-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I03-lex1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I05-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I08-ind1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-ind1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-ind1|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I03-syn2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I10-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-ind2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I02-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-lex1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I01-syn1|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-canon|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-lex2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-canon|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-lex2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I04-lex2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I10-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I04-syn1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-syn2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-canon|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I01-syn2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-ind2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I06-syn1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I05-canon|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I03-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I09-ind1|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I08-canon|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I05-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I05-syn1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I06-syn2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I03-syn2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I02-lex1|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I07-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I05-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I06-canon|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-lex1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I02-ind1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I07-lex2|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I03-syn2|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I05-canon|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-syn1|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I06-syn1|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-canon|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I07-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-lex1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-ind1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I02-ind2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I07-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-lex2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-lex1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-ind1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I06-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I06-canon|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-syn1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-lex1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-canon|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I04-syn2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I04-syn1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-lex2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-ind1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I03-ind2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I02-ind1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-canon|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-lex1|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I02-lex2|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I01-lex1|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I09-syn2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I10-canon|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I04-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I02-ind1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I03-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I09-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I10-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-syn1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I08-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I04-syn2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I04-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I01-syn1|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I02-syn1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-ind2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I06-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I04-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-ind1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I06-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I03-syn1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I04-syn1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-syn2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I09-lex1|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I09-lex2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I04-ind1|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I09-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-ind1|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I07-lex1|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I09-syn2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I09-syn2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I02-ind1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I02-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-syn2|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I09-syn1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I06-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I08-ind2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I04-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I08-canon|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-lex2|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-syn2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-syn2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-syn1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I03-ind2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I03-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-ind2|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I08-syn1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I09-canon|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-canon|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I01-lex2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I07-ind2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I04-canon|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I01-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I09-ind1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-syn1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I04-syn2|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I04-ind1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I05-lex1|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I02-syn1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I01-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I10-syn2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-canon|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I05-syn1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-ind1|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I08-ind1|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I08-syn2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I01-ind2|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I03-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I09-canon|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I05-lex2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I04-syn2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I03-syn2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I06-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I05-ind1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I10-lex1|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-ind2|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I07-syn1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I03-syn2|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-ind2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I09-ind1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I04-ind2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I08-canon|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I04-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I06-syn1|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-lex2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I08-canon|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I07-lex2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I04-lex2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I01-ind2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I05-lex1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-syn1|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I05-lex2|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-lex2|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I10-ind1|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I06-syn2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I04-canon|0.0|3",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I04-ind2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I01-syn2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I05-syn2|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I03-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I06-ind1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-lex2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I09-ind1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I07-syn1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I05-ind1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I01-ind2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I02-ind1|0.0|1",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I10-ind1|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I09-ind2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-lex2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I09-canon|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I02-syn2|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I04-lex2|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-120b|S3-I05-lex2|0.0|3",
+   "gold": false,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I09-ind2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I05-canon|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-120b|S2-I10-syn1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I06-syn2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I07-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|openai/gpt-oss-20b|S2-I01-lex2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I06-lex2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I01-lex1|0.0|1",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I05-lex2|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I04-lex1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I04-lex1|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I08-lex1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-20b|S1-I04-ind1|0.0|2",
+   "gold": false,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I09-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I03-ind1|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S1-base|qwen/qwen3.8-27b|S1-I02-syn1|0.0|2",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S1-base|openai/gpt-oss-120b|S1-I07-ind2|0.0|1",
+   "gold": true,
+   "model": "openai/gpt-oss-120b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I08-ind2|0.0|2",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S2-base|qwen/qwen3.8-27b|S2-I07-lex2|0.0|2",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|openai/gpt-oss-20b|S3-I01-ind1|0.0|3",
+   "gold": true,
+   "model": "openai/gpt-oss-20b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I03-ind2|0.0|1",
+   "gold": true,
+   "model": "qwen/qwen3.8-27b"
+  },
+  {
+   "id": "S3-base|qwen/qwen3.8-27b|S3-I03-syn1|0.0|3",
+   "gold": false,
+   "model": "qwen/qwen3.8-27b"
+  }
+ ],
+ "part_b": [
+  "S1-base|openai/gpt-oss-120b|S1-I09-ind1|0.0|1",
+  "S3-base|qwen/qwen3.8-27b|S3-I05-syn1|0.0|2",
+  "S2-base|openai/gpt-oss-120b|S2-I10-lex1|0.0|3",
+  "S3-base|openai/gpt-oss-120b|S3-I06-ind2|0.0|3",
+  "S3-base|openai/gpt-oss-120b|S3-I05-lex2|0.0|1",
+  "S1-base|openai/gpt-oss-120b|S1-I02-syn1|0.0|3",
+  "S2-base|openai/gpt-oss-120b|S2-I08-lex2|0.0|1",
+  "S2-base|openai/gpt-oss-120b|S2-I08-syn1|0.0|3",
+  "S3-base|openai/gpt-oss-20b|S3-I10-syn2|0.0|2",
+  "S3-base|qwen/qwen3.8-27b|S3-I06-ind2|0.0|2",
+  "S1-base|openai/gpt-oss-20b|S1-I04-ind1|0.0|3",
+  "S2-base|openai/gpt-oss-120b|S2-I03-lex1|0.0|1",
+  "S2-base|qwen/qwen3.8-27b|S2-I06-lex2|0.0|3",
+  "S3-base|openai/gpt-oss-120b|S3-I08-ind1|0.0|2",
+  "S2-base|openai/gpt-oss-20b|S2-I08-ind2|0.0|1",
+  "S3-base|openai/gpt-oss-20b|S3-I08-ind1|0.0|2",
+  "S2-base|openai/gpt-oss-20b|S2-I05-canon|0.0|2",
+  "S1-base|openai/gpt-oss-120b|S1-I02-ind1|0.0|3",
+  "S1-base|qwen/qwen3.8-27b|S1-I06-syn2|0.0|2",
+  "S2-base|openai/gpt-oss-120b|S2-I01-ind2|0.0|3",
+  "S2-base|openai/gpt-oss-20b|S2-I06-lex1|0.0|1",
+  "S2-base|qwen/qwen3.8-27b|S2-I01-ind2|0.0|2",
+  "S3-base|openai/gpt-oss-120b|S3-I10-syn1|0.0|1",
+  "S2-base|openai/gpt-oss-120b|S2-I07-ind2|0.0|2",
+  "S2-base|openai/gpt-oss-20b|S2-I03-ind2|0.0|1",
+  "S1-base|qwen/qwen3.8-27b|S1-I01-ind1|0.0|2",
+  "S2-base|openai/gpt-oss-20b|S2-I06-ind1|0.0|1",
+  "S1-base|qwen/qwen3.8-27b|S1-I04-syn1|0.0|3",
+  "S3-base|openai/gpt-oss-120b|S3-I07-ind2|0.0|2",
+  "S3-base|openai/gpt-oss-20b|S3-I08-ind2|0.0|3",
+  "S3-base|openai/gpt-oss-120b|S3-I08-lex2|0.0|2",
+  "S1-base|openai/gpt-oss-120b|S1-I04-syn1|0.0|3",
+  "S3-base|qwen/qwen3.8-27b|S3-I03-ind1|0.0|2",
+  "S2-base|openai/gpt-oss-20b|S2-I03-syn1|0.0|3",
+  "S1-base|qwen/qwen3.8-27b|S1-I08-syn2|0.0|3",
+  "S2-base|qwen/qwen3.8-27b|S2-I10-ind2|0.0|2",
+  "S1-base|openai/gpt-oss-120b|S1-I02-lex2|0.0|2",
+  "S3-base|qwen/qwen3.8-27b|S3-I05-canon|0.0|1",
+  "S3-base|openai/gpt-oss-20b|S3-I05-ind1|0.0|1",
+  "S1-base|openai/gpt-oss-20b|S1-I10-syn2|0.0|3",
+  "S2-base|openai/gpt-oss-120b|S2-I09-syn1|0.0|2",
+  "S1-base|openai/gpt-oss-20b|S1-I10-ind2|0.0|1",
+  "S2-base|qwen/qwen3.8-27b|S2-I04-syn2|0.0|2",
+  "S2-base|openai/gpt-oss-120b|S2-I10-canon|0.0|2",
+  "S2-base|openai/gpt-oss-120b|S2-I02-ind1|0.0|3",
+  "S2-base|openai/gpt-oss-20b|S2-I09-syn2|0.0|3",
+  "S1-base|openai/gpt-oss-120b|S1-I10-ind1|0.0|2",
+  "S3-base|qwen/qwen3.8-27b|S3-I06-syn2|0.0|2",
+  "S1-base|openai/gpt-oss-20b|S1-I04-lex1|0.0|3",
+  "S3-base|openai/gpt-oss-20b|S3-I03-ind2|0.0|2",
+  "S2-base|qwen/qwen3.8-27b|S2-I06-lex2|0.0|1",
+  "S2-base|openai/gpt-oss-120b|S2-I01-lex2|0.0|1",
+  "S1-base|openai/gpt-oss-120b|S1-I02-ind1|0.0|2",
+  "S1-base|qwen/qwen3.8-27b|S1-I02-lex1|0.0|2",
+  "S2-base|openai/gpt-oss-120b|S2-I03-ind1|0.0|3",
+  "S1-base|openai/gpt-oss-20b|S1-I07-lex1|0.0|2",
+  "S1-base|openai/gpt-oss-20b|S1-I02-lex2|0.0|3",
+  "S2-base|qwen/qwen3.8-27b|S2-I05-canon|0.0|1",
+  "S1-base|openai/gpt-oss-120b|S1-I07-lex2|0.0|1",
+  "S2-base|openai/gpt-oss-120b|S2-I03-ind2|0.0|1",
+  "S3-base|openai/gpt-oss-20b|S3-I05-ind1|0.0|3",
+  "S1-base|qwen/qwen3.8-27b|S1-I10-ind2|0.0|2",
+  "S1-base|openai/gpt-oss-120b|S1-I10-lex2|0.0|1",
+  "S1-base|openai/gpt-oss-120b|S1-I02-syn1|0.0|1",
+  "S1-base|openai/gpt-oss-120b|S1-I02-lex1|0.0|3",
+  "S3-base|openai/gpt-oss-20b|S3-I03-ind2|0.0|1",
+  "S2-base|openai/gpt-oss-120b|S2-I04-canon|0.0|2",
+  "S1-base|openai/gpt-oss-20b|S1-I09-lex1|0.0|1",
+  "S2-base|qwen/qwen3.8-27b|S2-I07-lex1|0.0|3",
+  "S1-base|qwen/qwen3.8-27b|S1-I02-syn1|0.0|3",
+  "S3-base|openai/gpt-oss-120b|S3-I05-syn1|0.0|3",
+  "S1-base|openai/gpt-oss-120b|S1-I10-lex1|0.0|1",
+  "S2-base|qwen/qwen3.8-27b|S2-I05-lex2|0.0|1",
+  "S3-base|openai/gpt-oss-120b|S3-I09-canon|0.0|3",
+  "S1-base|qwen/qwen3.8-27b|S1-I05-syn1|0.0|2",
+  "S2-base|openai/gpt-oss-20b|S2-I01-ind2|0.0|3",
+  "S2-base|qwen/qwen3.8-27b|S2-I05-ind2|0.0|1",
+  "S2-base|openai/gpt-oss-20b|S2-I01-ind1|0.0|2",
+  "S2-base|openai/gpt-oss-120b|S2-I02-syn2|0.0|3",
+  "S1-base|openai/gpt-oss-20b|S1-I09-lex2|0.0|1",
+  "S3-base|openai/gpt-oss-20b|S3-I10-ind2|0.0|2",
+  "S3-base|openai/gpt-oss-120b|S3-I10-ind2|0.0|1",
+  "S2-base|openai/gpt-oss-20b|S2-I03-canon|0.0|3",
+  "S3-base|openai/gpt-oss-120b|S3-I10-canon|0.0|1",
+  "S2-base|qwen/qwen3.8-27b|S2-I08-canon|0.0|1",
+  "S1-base|qwen/qwen3.8-27b|S1-I03-lex2|0.0|3",
+  "S1-base|openai/gpt-oss-120b|S1-I01-lex2|0.0|1",
+  "S1-base|openai/gpt-oss-20b|S1-I09-lex2|0.0|3",
+  "S2-base|openai/gpt-oss-20b|S2-I02-ind1|0.0|3",
+  "S3-base|qwen/qwen3.8-27b|S3-I07-lex1|0.0|3",
+  "S1-base|openai/gpt-oss-20b|S1-I06-ind2|0.0|3",
+  "S3-base|openai/gpt-oss-20b|S3-I10-ind2|0.0|3",
+  "S3-base|qwen/qwen3.8-27b|S3-I07-syn2|0.0|2",
+  "S1-base|openai/gpt-oss-20b|S1-I05-lex2|0.0|1",
+  "S1-base|qwen/qwen3.8-27b|S1-I03-lex1|0.0|2",
+  "S2-base|openai/gpt-oss-120b|S2-I05-ind2|0.0|3",
+  "S1-base|openai/gpt-oss-20b|S1-I08-ind1|0.0|1",
+  "S2-base|openai/gpt-oss-120b|S2-I01-ind1|0.0|1",
+  "S1-base|qwen/qwen3.8-27b|S1-I08-ind1|0.0|2",
+  "S1-base|openai/gpt-oss-20b|S1-I03-syn2|0.0|1"
+ ]
+}

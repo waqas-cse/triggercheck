@@ -1,0 +1,4 @@
+model,intents,B1_flags,B2_flags,framework_flags,detection_gain
+A1,30,1,1,26,25
+A2,30,11,15,28,13
+B,30,1,1,26,25

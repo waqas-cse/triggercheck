@@ -1,0 +1,7 @@
+requests
+jsonschema
+numpy
+pandas
+scipy
+matplotlib
+python-docx

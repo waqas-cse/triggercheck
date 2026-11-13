@@ -1,0 +1,3 @@
+temperature,repeats,canonical_accuracy,paraphrase_accuracy,repetition_only_flags,framework_tfr,framework_cases
+0.0,3,0.9777777777777777,0.95,1/30,0.05,180
+0.7,5,0.9866666666666667,0.9477777777777778,2/30,0.10555555555555556,180

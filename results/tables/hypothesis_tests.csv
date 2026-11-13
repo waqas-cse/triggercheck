@@ -1,0 +1,10 @@
+hyp,scope,stat,p_raw,p_holm_family
+H1,A1,"canon-ok/para-fail=5, canon-fail/para-ok=2",0.453125,1.0
+H1,A2,"canon-ok/para-fail=33, canon-fail/para-ok=42",0.3556992390814873,1.0
+H1,B,"canon-ok/para-fail=5, canon-fail/para-ok=4",1.0,1.0
+H2,pooled,"63/73 = 0.863 [0.766, 0.924] vs 10%",2.204624187759169e-52,6.613872563277507e-52
+H2,"pooled, within-model checks only (C1, C3)","23/73 = 0.315 [0.220, 0.429] vs 10%",3.7934586665609134e-07,6.613872563277507e-52
+H3,A1,"flagged 2/6 fail vs unflagged 2/24; RR=3.57 [0.77, 16.66]",0.1691297208538588,1.4568318438714815e-06
+H3,A2,"flagged 20/29 fail vs unflagged 1/1; RR=0.91 [0.39, 2.10]",1.0,1.4568318438714815e-06
+H3,B,"flagged 2/4 fail vs unflagged 3/26; RR=3.86 [1.04, 14.34]",0.11877394636015326,1.4568318438714815e-06
+H3,pooled,"flagged 24/39 fail vs unflagged 6/51; RR=4.90 [2.29, 10.48]",7.284159219357407e-07,1.4568318438714815e-06

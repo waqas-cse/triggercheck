@@ -1,0 +1,41 @@
+{
+ "H2": {
+  "n": 73,
+  "x": 63
+ },
+ "H2_within": {
+  "n": 73,
+  "x": 23
+ },
+ "H2_by_model": {
+  "A1": {
+   "n": 29,
+   "x": 5
+  },
+  "A2": {
+   "n": 15,
+   "x": 13
+  },
+  "B": {
+   "n": 29,
+   "x": 5
+  }
+ },
+ "E5": {
+  "kappa_between_judges": 0.9909899086977416,
+  "judge_accuracy": {
+   "openai/gpt-oss-20b": 0.8666666666666667,
+   "qwen/qwen3.8-27b": 0.87
+  },
+  "part_a_scored": 600,
+  "part_a_record_agreement": {
+   "accuracy": 0.9533333333333334,
+   "precision": 0.9497307001795332,
+   "recall": 1.0,
+   "kappa": 0.7303111054034096,
+   "pass_rate": 0.9283333333333333
+  },
+  "disagreement_records": 68,
+  "complete": true
+ }
+}
